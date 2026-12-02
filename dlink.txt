@@ -1,1 +1,1 @@
-https://github.com/Electroiscoding/NTA-updater/releases/download/v4.23/nta-4.23-release.apk
+https://github.com/Electroiscoding/NTA-updater/releases/download/v4.24/nta-4.24-release.apk
