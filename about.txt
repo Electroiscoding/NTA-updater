@@ -1,3 +1,4 @@
 bug fixes
 app optimsation
-netuark haze improvement
+ui glitch fixes
+
